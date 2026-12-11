@@ -1,0 +1,4427 @@
+{
+  "adminCredentialHash": null,
+  "adminEmail": null,
+  "users": [
+    {
+      "id": "usr-sandbox-7ad42d27",
+      "email": "beginner.sandbox@aiforexscalper.local",
+      "fullName": "Alex Mercer (Guided Trader)",
+      "passwordHash": "d783dbf0a47bd5a23623e7044de67f28:72cab50b77932fd62878e0ca8f33f9af0fb9e4e3119e7f5dcb0fea55362f5d8a52605afed19c7125ab7131811378ab564f65aefb2ea4f759f5738bb30f360bfe",
+      "role": "trader",
+      "operatingMode": "beginner",
+      "plan": "pro",
+      "wizardStep": 3,
+      "selectedInstruments": [
+        "XAUUSD",
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      "createdAt": "2026-12-03T13:57:16.874Z"
+    }
+  ],
+  "riskConfigs": {
+    "usr-sandbox-7ad42d27": {
+      "riskPerTradePct": 0.25,
+      "maxRiskPerTradePct": 0.5,
+      "liveValidationMode": true,
+      "liveValidationRiskPct": 0.1,
+      "liveValidationDailyLossPct": 1,
+      "dailyLossLimitPct": 2,
+      "maxDrawdownPct": 6,
+      "maxSimultaneousPositions": 3,
+      "minRiskRewardRatio": 1.5,
+      "maxSpreadPips": 2.5,
+      "correlationGuardEnabled": true,
+      "newsFilterEnabled": true,
+      "sessionFilter": "london_ny"
+    },
+    "usr-test-learn": {
+      "riskPerTradePct": 0.25,
+      "maxRiskPerTradePct": 0.5,
+      "liveValidationMode": true,
+      "liveValidationRiskPct": 0.1,
+      "liveValidationDailyLossPct": 1,
+      "dailyLossLimitPct": 2,
+      "maxDrawdownPct": 6,
+      "maxSimultaneousPositions": 3,
+      "minRiskRewardRatio": 1.5,
+      "maxSpreadPips": 2.5,
+      "correlationGuardEnabled": true,
+      "newsFilterEnabled": true,
+      "sessionFilter": "london_ny"
+    }
+  },
+  "brokers": {
+    "usr-sandbox-7ad42d27": {
+      "id": "brk-df7ac2a7",
+      "userId": "usr-sandbox-7ad42d27",
+      "brokerName": "Exness",
+      "accountType": "MT5 Standard",
+      "server": "Exness-MT5Real35",
+      "loginMasked": "****4821",
+      "symbolSuffix": "m",
+      "encryptedPassword": "23a9ca19ed2911d35d8705d1:a9eb1face6de4b7a256bdd0146efba1a:2ad9e289b977a1b6f3912f75",
+      "isDemo": false,
+      "leverage": "1:500",
+      "currency": "USD",
+      "balance": 10000,
+      "equity": 10000,
+      "freeMargin": 9600,
+      "compatibilityStatus": "verified",
+      "checks": [
+        {
+          "id": "chk-broker",
+          "label": "Exness MT5 Standard Server Reachable",
+          "passed": true,
+          "detail": "Verified handshake with Exness-MT5Real35 (14ms ping). Trading credentials only; no withdrawal access."
+        },
+        {
+          "id": "chk-suffix",
+          "label": "Automatic Broker Symbol Suffix Detection",
+          "passed": true,
+          "detail": "Detected Exness Standard suffix \"m\" (e.g., XAUUSDm, EURUSDm)."
+        },
+        {
+          "id": "chk-hedging",
+          "label": "MT5 Hedging & Contract Specification Check",
+          "passed": true,
+          "detail": "Verified 0.01 min lot, SL/TP execution permissions, and margin requirements."
+        },
+        {
+          "id": "chk-leverage",
+          "label": "Margin & Leverage Compatibility",
+          "passed": true,
+          "detail": "Configured leverage 1:500 supports 0.10%-0.50% equity sizing."
+        }
+      ],
+      "connectedAt": "2026-12-03T14:41:30.220Z"
+    }
+  },
+  "vpsInstances": {
+    "usr-sandbox-7ad42d27": {
+      "id": "vps-c58befb4",
+      "userId": "usr-sandbox-7ad42d27",
+      "mode": "managed",
+      "region": "London LD4",
+      "os": "Windows Server 2022 Datacenter",
+      "hostname": "exness-node-5c39.managed",
+      "ipMasked": "185.44.164.***",
+      "status": "online",
+      "continuesWhenPhoneOffline": true,
+      "services": {
+        "mt5Terminal": {
+          "name": "Official Exness MT5 Terminal",
+          "status": "running",
+          "version": "5.0.45"
+        },
+        "mql5Ea": {
+          "name": "AIForexScalper_EA.ex5",
+          "status": "running",
+          "version": "2.4.1"
+        },
+        "pythonAiEngine": {
+          "name": "Python Multi-TF AI Engine",
+          "status": "running",
+          "version": "2.4.1"
+        },
+        "tradingComms": {
+          "name": "WebSocket Bridge Service",
+          "status": "running",
+          "version": "2.4.1"
+        },
+        "healthMonitor": {
+          "name": "Health Monitoring Agent",
+          "status": "running",
+          "version": "1.9.0"
+        }
+      },
+      "cpuPct": 18,
+      "ramPct": 42,
+      "latencyMs": 4,
+      "appVersion": "2.4.1",
+      "lastBackupAt": "2026-12-03T14:10:40.007Z",
+      "resilienceChecks": {
+        "reconnectVerified": true,
+        "vpsRestartVerified": true,
+        "emergencyStopVerified": true
+      },
+      "createdAt": "2026-12-03T14:10:40.007Z"
+    }
+  },
+  "vpsInstallTokens": {},
+  "bots": {
+    "usr-sandbox-7ad42d27": {
+      "userId": "usr-sandbox-7ad42d27",
+      "status": "stopped",
+      "mode": "demo",
+      "dailyPnlUsd": 0,
+      "dailyLossPct": 0,
+      "peakEquity": 10000,
+      "currentDrawdownPct": 0,
+      "startedAt": null,
+      "lastSignalAt": "2026-12-03T14:10:56.299Z"
+    },
+    "usr-test-learn": {
+      "userId": "usr-test-learn",
+      "status": "stopped",
+      "mode": "demo",
+      "dailyPnlUsd": 0,
+      "dailyLossPct": 0,
+      "peakEquity": 10000,
+      "currentDrawdownPct": 0,
+      "startedAt": null,
+      "lastSignalAt": null
+    }
+  },
+  "positions": [
+    {
+      "id": "pos-a40b5953",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "XAUUSD",
+      "side": "BUY",
+      "lotSize": 0.04,
+      "entryPrice": 2647.14,
+      "currentPrice": 2647.14,
+      "stopLoss": 2644.74,
+      "takeProfit": 2650.74,
+      "pnlUsd": 0,
+      "pips": 0,
+      "commissionUsd": 0,
+      "slippagePips": 0.4,
+      "strategy": "M5 Liquidity Sweep Scalp",
+      "confidenceScore": 88,
+      "marketRegime": "Ranging",
+      "session": "New York",
+      "mode": "demo",
+      "status": "CLOSED",
+      "openedAt": "2026-12-03T14:10:40.070Z",
+      "closedAt": "2026-12-03T14:10:40.096Z",
+      "closeReason": "Closed by trader"
+    },
+    {
+      "id": "pos-eec8e37c",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "XAUUSD",
+      "side": "SELL",
+      "lotSize": 0.04,
+      "entryPrice": 2639.85,
+      "currentPrice": 2639.85,
+      "stopLoss": 2642.25,
+      "takeProfit": 2636.25,
+      "pnlUsd": 0,
+      "pips": 0,
+      "commissionUsd": 0,
+      "slippagePips": 0.4,
+      "strategy": "M5 Liquidity Sweep Scalp",
+      "confidenceScore": 88,
+      "marketRegime": "Ranging",
+      "session": "New York",
+      "mode": "demo",
+      "status": "CLOSED",
+      "openedAt": "2026-12-03T14:09:56.663Z",
+      "closedAt": "2026-12-03T14:09:56.678Z",
+      "closeReason": "Closed by trader"
+    },
+    {
+      "id": "pos-62f19108",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "XAUUSD",
+      "side": "BUY",
+      "lotSize": 0.04,
+      "entryPrice": 2649.64,
+      "currentPrice": 2649.64,
+      "stopLoss": 2647.24,
+      "takeProfit": 2653.24,
+      "pnlUsd": 0,
+      "pips": 0,
+      "commissionUsd": 0,
+      "slippagePips": 0.4,
+      "strategy": "M5 Liquidity Sweep Scalp",
+      "confidenceScore": 88,
+      "marketRegime": "Ranging",
+      "session": "New York",
+      "mode": "demo",
+      "status": "CLOSED",
+      "openedAt": "2026-12-03T14:09:13.333Z",
+      "closedAt": "2026-12-03T14:09:13.343Z",
+      "closeReason": "Closed by trader"
+    },
+    {
+      "id": "pos-e44ed334",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "XAUUSD",
+      "side": "SELL",
+      "lotSize": 0.04,
+      "entryPrice": 2649.77,
+      "currentPrice": 2649.77,
+      "stopLoss": 2652.17,
+      "takeProfit": 2646.17,
+      "pnlUsd": 0,
+      "pips": 0,
+      "commissionUsd": 0,
+      "slippagePips": 0.4,
+      "strategy": "M5 Liquidity Sweep Scalp",
+      "confidenceScore": 88,
+      "marketRegime": "Ranging",
+      "session": "New York",
+      "mode": "demo",
+      "status": "CLOSED",
+      "openedAt": "2026-12-03T14:08:54.437Z",
+      "closedAt": "2026-12-03T14:08:54.446Z",
+      "closeReason": "Closed by trader"
+    }
+  ],
+  "backtests": [
+    {
+      "id": "btres-e3d2ad26",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "USDCHF",
+      "timeframe": "M5",
+      "days": 30,
+      "initialBalance": 10000,
+      "finalBalance": 10260.49,
+      "netProfitUsd": 260.49,
+      "returnPct": 2.6,
+      "winRatePct": 60.8,
+      "profitFactor": 2.26,
+      "maxDrawdownPct": 0.41,
+      "totalTrades": 51,
+      "splits": {
+        "trainingReturnPct": 0.91,
+        "validationReturnPct": 0.79,
+        "outOfSampleReturnPct": 0.9,
+        "outOfSampleProfitFactor": 3.87,
+        "outOfSampleMaxDdPct": 0.21
+      },
+      "regimesTested": [
+        "Trending",
+        "Ranging",
+        "High Volatility",
+        "Breakout"
+      ],
+      "passedAcceptanceGate": true,
+      "gateNotes": [
+        "Out-of-sample split: 0.9% return, Profit Factor 3.87, Max DD 0.21%.",
+        "Max drawdown (0.41%) remained strictly inside 6% threshold.",
+        "In-sample (2.26) and OOS (3.87) profit factors passed acceptance gates.",
+        "Modeled variable Exness spreads, slippage, and zero-martingale stop losses."
+      ],
+      "equityCurve": [
+        {
+          "index": 0,
+          "equity": 10000,
+          "drawdownPct": 0
+        },
+        {
+          "index": 1,
+          "equity": 9989.56,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 2,
+          "equity": 10004.59,
+          "drawdownPct": 0
+        },
+        {
+          "index": 3,
+          "equity": 9994.31,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 4,
+          "equity": 9984.03,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 5,
+          "equity": 9998.82,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 6,
+          "equity": 9988.46,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 7,
+          "equity": 10003.57,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 8,
+          "equity": 10018.84,
+          "drawdownPct": 0
+        },
+        {
+          "index": 9,
+          "equity": 10033.87,
+          "drawdownPct": 0
+        },
+        {
+          "index": 10,
+          "equity": 10023.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 11,
+          "equity": 10038.78,
+          "drawdownPct": 0
+        },
+        {
+          "index": 12,
+          "equity": 10028.26,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 13,
+          "equity": 10017.9,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 14,
+          "equity": 10032.93,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 15,
+          "equity": 10022.49,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 16,
+          "equity": 10037.6,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 17,
+          "equity": 10052.71,
+          "drawdownPct": 0
+        },
+        {
+          "index": 18,
+          "equity": 10042.27,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 19,
+          "equity": 10057.14,
+          "drawdownPct": 0
+        },
+        {
+          "index": 20,
+          "equity": 10046.78,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 21,
+          "equity": 10061.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 22,
+          "equity": 10077,
+          "drawdownPct": 0
+        },
+        {
+          "index": 23,
+          "equity": 10092.03,
+          "drawdownPct": 0
+        },
+        {
+          "index": 24,
+          "equity": 10081.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 25,
+          "equity": 10071.47,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 26,
+          "equity": 10060.95,
+          "drawdownPct": 0.31
+        },
+        {
+          "index": 27,
+          "equity": 10076.06,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 28,
+          "equity": 10091.33,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 29,
+          "equity": 10106.52,
+          "drawdownPct": 0
+        },
+        {
+          "index": 30,
+          "equity": 10121.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 31,
+          "equity": 10136.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 32,
+          "equity": 10126.46,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 33,
+          "equity": 10116.02,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 34,
+          "equity": 10105.9,
+          "drawdownPct": 0.3
+        },
+        {
+          "index": 35,
+          "equity": 10095.54,
+          "drawdownPct": 0.41
+        },
+        {
+          "index": 36,
+          "equity": 10110.41,
+          "drawdownPct": 0.26
+        },
+        {
+          "index": 37,
+          "equity": 10125.36,
+          "drawdownPct": 0.11
+        },
+        {
+          "index": 38,
+          "equity": 10140.23,
+          "drawdownPct": 0
+        },
+        {
+          "index": 39,
+          "equity": 10155.1,
+          "drawdownPct": 0
+        },
+        {
+          "index": 40,
+          "equity": 10170.37,
+          "drawdownPct": 0
+        },
+        {
+          "index": 41,
+          "equity": 10185.56,
+          "drawdownPct": 0
+        },
+        {
+          "index": 42,
+          "equity": 10200.51,
+          "drawdownPct": 0
+        },
+        {
+          "index": 43,
+          "equity": 10215.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 44,
+          "equity": 10230.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 45,
+          "equity": 10220.37,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 46,
+          "equity": 10209.93,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 47,
+          "equity": 10225.04,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 48,
+          "equity": 10240.31,
+          "drawdownPct": 0
+        },
+        {
+          "index": 49,
+          "equity": 10255.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 50,
+          "equity": 10245.22,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 51,
+          "equity": 10260.49,
+          "drawdownPct": 0
+        }
+      ],
+      "trades": [
+        {
+          "id": "bt-51",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88531,
+          "exitPrice": 0.88338,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-03T08:10:40.038Z",
+          "closedAt": "2026-12-03T12:10:40.038Z"
+        },
+        {
+          "id": "bt-50",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88511,
+          "exitPrice": 0.88643,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.3,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T18:10:40.038Z",
+          "closedAt": "2026-12-02T22:10:40.038Z"
+        },
+        {
+          "id": "bt-49",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88445,
+          "exitPrice": 0.88251,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.1,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T04:10:40.038Z",
+          "closedAt": "2026-12-02T08:10:40.038Z"
+        },
+        {
+          "id": "bt-48",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88466,
+          "exitPrice": 0.88659,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T14:10:40.038Z",
+          "closedAt": "2026-12-01T18:10:40.038Z"
+        },
+        {
+          "id": "bt-47",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88557,
+          "exitPrice": 0.88748,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.1,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T00:10:40.038Z",
+          "closedAt": "2026-12-01T04:10:40.038Z"
+        },
+        {
+          "id": "bt-46",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88545,
+          "exitPrice": 0.88677,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-30T10:10:40.038Z",
+          "closedAt": "2026-11-30T14:10:40.038Z"
+        },
+        {
+          "id": "bt-45",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88528,
+          "exitPrice": 0.88395,
+          "lotSize": 0.07,
+          "pnlUsd": -10.52,
+          "pips": -13.3,
+          "spreadPips": 1.5,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T20:10:40.038Z",
+          "closedAt": "2026-11-30T00:10:40.038Z"
+        },
+        {
+          "id": "bt-44",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88427,
+          "exitPrice": 0.88621,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T06:10:40.038Z",
+          "closedAt": "2026-11-29T10:10:40.038Z"
+        },
+        {
+          "id": "bt-43",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88381,
+          "exitPrice": 0.88571,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.1,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T16:10:40.038Z",
+          "closedAt": "2026-11-28T20:10:40.038Z"
+        },
+        {
+          "id": "bt-42",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.88597,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.6,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T02:10:40.038Z",
+          "closedAt": "2026-11-28T06:10:40.038Z"
+        },
+        {
+          "id": "bt-41",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88436,
+          "exitPrice": 0.88628,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.5,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-27T12:10:40.038Z",
+          "closedAt": "2026-11-27T16:10:40.038Z"
+        },
+        {
+          "id": "bt-40",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88448,
+          "exitPrice": 0.88641,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.4,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T22:10:40.038Z",
+          "closedAt": "2026-11-27T02:10:40.038Z"
+        },
+        {
+          "id": "bt-39",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.884,
+          "exitPrice": 0.88588,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T08:10:40.038Z",
+          "closedAt": "2026-11-26T12:10:40.038Z"
+        },
+        {
+          "id": "bt-38",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.8822,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T18:10:40.038Z",
+          "closedAt": "2026-11-25T22:10:40.038Z"
+        },
+        {
+          "id": "bt-37",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88417,
+          "exitPrice": 0.88228,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.3,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T04:10:40.038Z",
+          "closedAt": "2026-11-25T08:10:40.038Z"
+        },
+        {
+          "id": "bt-36",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88418,
+          "exitPrice": 0.88606,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.5,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T14:10:40.038Z",
+          "closedAt": "2026-11-24T18:10:40.038Z"
+        },
+        {
+          "id": "bt-35",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88384,
+          "exitPrice": 0.88515,
+          "lotSize": 0.07,
+          "pnlUsd": -10.36,
+          "pips": -13.1,
+          "spreadPips": 1.4,
+          "slippagePips": 0.4,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T00:10:40.038Z",
+          "closedAt": "2026-11-24T04:10:40.038Z"
+        },
+        {
+          "id": "bt-34",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88328,
+          "exitPrice": 0.88456,
+          "lotSize": 0.07,
+          "pnlUsd": -10.12,
+          "pips": -12.8,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-23T10:10:40.038Z",
+          "closedAt": "2026-11-23T14:10:40.038Z"
+        },
+        {
+          "id": "bt-33",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88335,
+          "exitPrice": 0.88467,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.2,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T20:10:40.038Z",
+          "closedAt": "2026-11-23T00:10:40.038Z"
+        },
+        {
+          "id": "bt-32",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.8835,
+          "exitPrice": 0.88221,
+          "lotSize": 0.07,
+          "pnlUsd": -10.2,
+          "pips": -12.9,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T06:10:40.038Z",
+          "closedAt": "2026-11-22T10:10:40.038Z"
+        },
+        {
+          "id": "bt-31",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88334,
+          "exitPrice": 0.88144,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T16:10:40.038Z",
+          "closedAt": "2026-11-21T20:10:40.038Z"
+        },
+        {
+          "id": "bt-30",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88225,
+          "exitPrice": 0.88416,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T02:10:40.038Z",
+          "closedAt": "2026-11-21T06:10:40.038Z"
+        },
+        {
+          "id": "bt-29",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88263,
+          "exitPrice": 0.88071,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-20T12:10:40.038Z",
+          "closedAt": "2026-11-20T16:10:40.038Z"
+        },
+        {
+          "id": "bt-28",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88178,
+          "exitPrice": 0.88371,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T22:10:40.038Z",
+          "closedAt": "2026-11-20T02:10:40.038Z"
+        },
+        {
+          "id": "bt-27",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88237,
+          "exitPrice": 0.88428,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T08:10:40.038Z",
+          "closedAt": "2026-11-19T12:10:40.038Z"
+        }
+      ],
+      "createdAt": "2026-12-03T14:10:40.039Z"
+    },
+    {
+      "id": "btres-2dd9b074",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "USDCHF",
+      "timeframe": "M5",
+      "days": 30,
+      "initialBalance": 10000,
+      "finalBalance": 10260.49,
+      "netProfitUsd": 260.49,
+      "returnPct": 2.6,
+      "winRatePct": 60.8,
+      "profitFactor": 2.26,
+      "maxDrawdownPct": 0.41,
+      "totalTrades": 51,
+      "splits": {
+        "trainingReturnPct": 0.91,
+        "validationReturnPct": 0.79,
+        "outOfSampleReturnPct": 0.9,
+        "outOfSampleProfitFactor": 3.87,
+        "outOfSampleMaxDdPct": 0.21
+      },
+      "regimesTested": [
+        "Trending",
+        "Ranging",
+        "High Volatility",
+        "Breakout"
+      ],
+      "passedAcceptanceGate": true,
+      "gateNotes": [
+        "Out-of-sample split: 0.9% return, Profit Factor 3.87, Max DD 0.21%.",
+        "Max drawdown (0.41%) remained strictly inside 6% threshold.",
+        "In-sample (2.26) and OOS (3.87) profit factors passed acceptance gates.",
+        "Modeled variable Exness spreads, slippage, and zero-martingale stop losses."
+      ],
+      "equityCurve": [
+        {
+          "index": 0,
+          "equity": 10000,
+          "drawdownPct": 0
+        },
+        {
+          "index": 1,
+          "equity": 9989.56,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 2,
+          "equity": 10004.59,
+          "drawdownPct": 0
+        },
+        {
+          "index": 3,
+          "equity": 9994.31,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 4,
+          "equity": 9984.03,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 5,
+          "equity": 9998.82,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 6,
+          "equity": 9988.46,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 7,
+          "equity": 10003.57,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 8,
+          "equity": 10018.84,
+          "drawdownPct": 0
+        },
+        {
+          "index": 9,
+          "equity": 10033.87,
+          "drawdownPct": 0
+        },
+        {
+          "index": 10,
+          "equity": 10023.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 11,
+          "equity": 10038.78,
+          "drawdownPct": 0
+        },
+        {
+          "index": 12,
+          "equity": 10028.26,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 13,
+          "equity": 10017.9,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 14,
+          "equity": 10032.93,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 15,
+          "equity": 10022.49,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 16,
+          "equity": 10037.6,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 17,
+          "equity": 10052.71,
+          "drawdownPct": 0
+        },
+        {
+          "index": 18,
+          "equity": 10042.27,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 19,
+          "equity": 10057.14,
+          "drawdownPct": 0
+        },
+        {
+          "index": 20,
+          "equity": 10046.78,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 21,
+          "equity": 10061.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 22,
+          "equity": 10077,
+          "drawdownPct": 0
+        },
+        {
+          "index": 23,
+          "equity": 10092.03,
+          "drawdownPct": 0
+        },
+        {
+          "index": 24,
+          "equity": 10081.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 25,
+          "equity": 10071.47,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 26,
+          "equity": 10060.95,
+          "drawdownPct": 0.31
+        },
+        {
+          "index": 27,
+          "equity": 10076.06,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 28,
+          "equity": 10091.33,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 29,
+          "equity": 10106.52,
+          "drawdownPct": 0
+        },
+        {
+          "index": 30,
+          "equity": 10121.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 31,
+          "equity": 10136.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 32,
+          "equity": 10126.46,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 33,
+          "equity": 10116.02,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 34,
+          "equity": 10105.9,
+          "drawdownPct": 0.3
+        },
+        {
+          "index": 35,
+          "equity": 10095.54,
+          "drawdownPct": 0.41
+        },
+        {
+          "index": 36,
+          "equity": 10110.41,
+          "drawdownPct": 0.26
+        },
+        {
+          "index": 37,
+          "equity": 10125.36,
+          "drawdownPct": 0.11
+        },
+        {
+          "index": 38,
+          "equity": 10140.23,
+          "drawdownPct": 0
+        },
+        {
+          "index": 39,
+          "equity": 10155.1,
+          "drawdownPct": 0
+        },
+        {
+          "index": 40,
+          "equity": 10170.37,
+          "drawdownPct": 0
+        },
+        {
+          "index": 41,
+          "equity": 10185.56,
+          "drawdownPct": 0
+        },
+        {
+          "index": 42,
+          "equity": 10200.51,
+          "drawdownPct": 0
+        },
+        {
+          "index": 43,
+          "equity": 10215.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 44,
+          "equity": 10230.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 45,
+          "equity": 10220.37,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 46,
+          "equity": 10209.93,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 47,
+          "equity": 10225.04,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 48,
+          "equity": 10240.31,
+          "drawdownPct": 0
+        },
+        {
+          "index": 49,
+          "equity": 10255.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 50,
+          "equity": 10245.22,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 51,
+          "equity": 10260.49,
+          "drawdownPct": 0
+        }
+      ],
+      "trades": [
+        {
+          "id": "bt-51",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88531,
+          "exitPrice": 0.88338,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-03T08:09:56.619Z",
+          "closedAt": "2026-12-03T12:09:56.619Z"
+        },
+        {
+          "id": "bt-50",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88511,
+          "exitPrice": 0.88643,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.3,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T18:09:56.619Z",
+          "closedAt": "2026-12-02T22:09:56.619Z"
+        },
+        {
+          "id": "bt-49",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88445,
+          "exitPrice": 0.88251,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.1,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T04:09:56.619Z",
+          "closedAt": "2026-12-02T08:09:56.619Z"
+        },
+        {
+          "id": "bt-48",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88466,
+          "exitPrice": 0.88659,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T14:09:56.619Z",
+          "closedAt": "2026-12-01T18:09:56.619Z"
+        },
+        {
+          "id": "bt-47",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88557,
+          "exitPrice": 0.88748,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.1,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T00:09:56.619Z",
+          "closedAt": "2026-12-01T04:09:56.619Z"
+        },
+        {
+          "id": "bt-46",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88545,
+          "exitPrice": 0.88677,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-30T10:09:56.619Z",
+          "closedAt": "2026-11-30T14:09:56.619Z"
+        },
+        {
+          "id": "bt-45",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88528,
+          "exitPrice": 0.88395,
+          "lotSize": 0.07,
+          "pnlUsd": -10.52,
+          "pips": -13.3,
+          "spreadPips": 1.5,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T20:09:56.619Z",
+          "closedAt": "2026-11-30T00:09:56.619Z"
+        },
+        {
+          "id": "bt-44",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88427,
+          "exitPrice": 0.88621,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T06:09:56.619Z",
+          "closedAt": "2026-11-29T10:09:56.619Z"
+        },
+        {
+          "id": "bt-43",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88381,
+          "exitPrice": 0.88571,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.1,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T16:09:56.619Z",
+          "closedAt": "2026-11-28T20:09:56.619Z"
+        },
+        {
+          "id": "bt-42",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.88597,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.6,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T02:09:56.619Z",
+          "closedAt": "2026-11-28T06:09:56.619Z"
+        },
+        {
+          "id": "bt-41",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88436,
+          "exitPrice": 0.88628,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.5,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-27T12:09:56.619Z",
+          "closedAt": "2026-11-27T16:09:56.619Z"
+        },
+        {
+          "id": "bt-40",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88448,
+          "exitPrice": 0.88641,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.4,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T22:09:56.619Z",
+          "closedAt": "2026-11-27T02:09:56.619Z"
+        },
+        {
+          "id": "bt-39",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.884,
+          "exitPrice": 0.88588,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T08:09:56.619Z",
+          "closedAt": "2026-11-26T12:09:56.619Z"
+        },
+        {
+          "id": "bt-38",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.8822,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T18:09:56.619Z",
+          "closedAt": "2026-11-25T22:09:56.619Z"
+        },
+        {
+          "id": "bt-37",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88417,
+          "exitPrice": 0.88228,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.3,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T04:09:56.619Z",
+          "closedAt": "2026-11-25T08:09:56.619Z"
+        },
+        {
+          "id": "bt-36",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88418,
+          "exitPrice": 0.88606,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.5,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T14:09:56.619Z",
+          "closedAt": "2026-11-24T18:09:56.619Z"
+        },
+        {
+          "id": "bt-35",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88384,
+          "exitPrice": 0.88515,
+          "lotSize": 0.07,
+          "pnlUsd": -10.36,
+          "pips": -13.1,
+          "spreadPips": 1.4,
+          "slippagePips": 0.4,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T00:09:56.619Z",
+          "closedAt": "2026-11-24T04:09:56.619Z"
+        },
+        {
+          "id": "bt-34",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88328,
+          "exitPrice": 0.88456,
+          "lotSize": 0.07,
+          "pnlUsd": -10.12,
+          "pips": -12.8,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-23T10:09:56.619Z",
+          "closedAt": "2026-11-23T14:09:56.619Z"
+        },
+        {
+          "id": "bt-33",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88335,
+          "exitPrice": 0.88467,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.2,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T20:09:56.619Z",
+          "closedAt": "2026-11-23T00:09:56.619Z"
+        },
+        {
+          "id": "bt-32",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.8835,
+          "exitPrice": 0.88221,
+          "lotSize": 0.07,
+          "pnlUsd": -10.2,
+          "pips": -12.9,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T06:09:56.619Z",
+          "closedAt": "2026-11-22T10:09:56.619Z"
+        },
+        {
+          "id": "bt-31",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88334,
+          "exitPrice": 0.88144,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T16:09:56.619Z",
+          "closedAt": "2026-11-21T20:09:56.619Z"
+        },
+        {
+          "id": "bt-30",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88225,
+          "exitPrice": 0.88416,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T02:09:56.619Z",
+          "closedAt": "2026-11-21T06:09:56.619Z"
+        },
+        {
+          "id": "bt-29",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88263,
+          "exitPrice": 0.88071,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-20T12:09:56.619Z",
+          "closedAt": "2026-11-20T16:09:56.619Z"
+        },
+        {
+          "id": "bt-28",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88178,
+          "exitPrice": 0.88371,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T22:09:56.619Z",
+          "closedAt": "2026-11-20T02:09:56.619Z"
+        },
+        {
+          "id": "bt-27",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88237,
+          "exitPrice": 0.88428,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T08:09:56.619Z",
+          "closedAt": "2026-11-19T12:09:56.619Z"
+        }
+      ],
+      "createdAt": "2026-12-03T14:09:56.620Z"
+    },
+    {
+      "id": "btres-5751d62a",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "USDCHF",
+      "timeframe": "M5",
+      "days": 30,
+      "initialBalance": 10000,
+      "finalBalance": 10260.49,
+      "netProfitUsd": 260.49,
+      "returnPct": 2.6,
+      "winRatePct": 60.8,
+      "profitFactor": 2.26,
+      "maxDrawdownPct": 0.41,
+      "totalTrades": 51,
+      "splits": {
+        "trainingReturnPct": 0.91,
+        "validationReturnPct": 0.79,
+        "outOfSampleReturnPct": 0.9,
+        "outOfSampleProfitFactor": 3.87,
+        "outOfSampleMaxDdPct": 0.21
+      },
+      "regimesTested": [
+        "Trending",
+        "Ranging",
+        "High Volatility",
+        "Breakout"
+      ],
+      "passedAcceptanceGate": true,
+      "gateNotes": [
+        "Out-of-sample split: 0.9% return, Profit Factor 3.87, Max DD 0.21%.",
+        "Max drawdown (0.41%) remained strictly inside 6% threshold.",
+        "In-sample (2.26) and OOS (3.87) profit factors passed acceptance gates.",
+        "Modeled variable Exness spreads, slippage, and zero-martingale stop losses."
+      ],
+      "equityCurve": [
+        {
+          "index": 0,
+          "equity": 10000,
+          "drawdownPct": 0
+        },
+        {
+          "index": 1,
+          "equity": 9989.56,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 2,
+          "equity": 10004.59,
+          "drawdownPct": 0
+        },
+        {
+          "index": 3,
+          "equity": 9994.31,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 4,
+          "equity": 9984.03,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 5,
+          "equity": 9998.82,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 6,
+          "equity": 9988.46,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 7,
+          "equity": 10003.57,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 8,
+          "equity": 10018.84,
+          "drawdownPct": 0
+        },
+        {
+          "index": 9,
+          "equity": 10033.87,
+          "drawdownPct": 0
+        },
+        {
+          "index": 10,
+          "equity": 10023.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 11,
+          "equity": 10038.78,
+          "drawdownPct": 0
+        },
+        {
+          "index": 12,
+          "equity": 10028.26,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 13,
+          "equity": 10017.9,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 14,
+          "equity": 10032.93,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 15,
+          "equity": 10022.49,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 16,
+          "equity": 10037.6,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 17,
+          "equity": 10052.71,
+          "drawdownPct": 0
+        },
+        {
+          "index": 18,
+          "equity": 10042.27,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 19,
+          "equity": 10057.14,
+          "drawdownPct": 0
+        },
+        {
+          "index": 20,
+          "equity": 10046.78,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 21,
+          "equity": 10061.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 22,
+          "equity": 10077,
+          "drawdownPct": 0
+        },
+        {
+          "index": 23,
+          "equity": 10092.03,
+          "drawdownPct": 0
+        },
+        {
+          "index": 24,
+          "equity": 10081.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 25,
+          "equity": 10071.47,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 26,
+          "equity": 10060.95,
+          "drawdownPct": 0.31
+        },
+        {
+          "index": 27,
+          "equity": 10076.06,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 28,
+          "equity": 10091.33,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 29,
+          "equity": 10106.52,
+          "drawdownPct": 0
+        },
+        {
+          "index": 30,
+          "equity": 10121.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 31,
+          "equity": 10136.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 32,
+          "equity": 10126.46,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 33,
+          "equity": 10116.02,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 34,
+          "equity": 10105.9,
+          "drawdownPct": 0.3
+        },
+        {
+          "index": 35,
+          "equity": 10095.54,
+          "drawdownPct": 0.41
+        },
+        {
+          "index": 36,
+          "equity": 10110.41,
+          "drawdownPct": 0.26
+        },
+        {
+          "index": 37,
+          "equity": 10125.36,
+          "drawdownPct": 0.11
+        },
+        {
+          "index": 38,
+          "equity": 10140.23,
+          "drawdownPct": 0
+        },
+        {
+          "index": 39,
+          "equity": 10155.1,
+          "drawdownPct": 0
+        },
+        {
+          "index": 40,
+          "equity": 10170.37,
+          "drawdownPct": 0
+        },
+        {
+          "index": 41,
+          "equity": 10185.56,
+          "drawdownPct": 0
+        },
+        {
+          "index": 42,
+          "equity": 10200.51,
+          "drawdownPct": 0
+        },
+        {
+          "index": 43,
+          "equity": 10215.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 44,
+          "equity": 10230.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 45,
+          "equity": 10220.37,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 46,
+          "equity": 10209.93,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 47,
+          "equity": 10225.04,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 48,
+          "equity": 10240.31,
+          "drawdownPct": 0
+        },
+        {
+          "index": 49,
+          "equity": 10255.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 50,
+          "equity": 10245.22,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 51,
+          "equity": 10260.49,
+          "drawdownPct": 0
+        }
+      ],
+      "trades": [
+        {
+          "id": "bt-51",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88531,
+          "exitPrice": 0.88338,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-03T08:09:13.315Z",
+          "closedAt": "2026-12-03T12:09:13.315Z"
+        },
+        {
+          "id": "bt-50",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88511,
+          "exitPrice": 0.88643,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.3,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T18:09:13.315Z",
+          "closedAt": "2026-12-02T22:09:13.315Z"
+        },
+        {
+          "id": "bt-49",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88445,
+          "exitPrice": 0.88251,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.1,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T04:09:13.315Z",
+          "closedAt": "2026-12-02T08:09:13.315Z"
+        },
+        {
+          "id": "bt-48",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88466,
+          "exitPrice": 0.88659,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T14:09:13.315Z",
+          "closedAt": "2026-12-01T18:09:13.315Z"
+        },
+        {
+          "id": "bt-47",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88557,
+          "exitPrice": 0.88748,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.1,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T00:09:13.315Z",
+          "closedAt": "2026-12-01T04:09:13.315Z"
+        },
+        {
+          "id": "bt-46",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88545,
+          "exitPrice": 0.88677,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-30T10:09:13.315Z",
+          "closedAt": "2026-11-30T14:09:13.315Z"
+        },
+        {
+          "id": "bt-45",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88528,
+          "exitPrice": 0.88395,
+          "lotSize": 0.07,
+          "pnlUsd": -10.52,
+          "pips": -13.3,
+          "spreadPips": 1.5,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T20:09:13.315Z",
+          "closedAt": "2026-11-30T00:09:13.315Z"
+        },
+        {
+          "id": "bt-44",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88427,
+          "exitPrice": 0.88621,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T06:09:13.315Z",
+          "closedAt": "2026-11-29T10:09:13.315Z"
+        },
+        {
+          "id": "bt-43",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88381,
+          "exitPrice": 0.88571,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.1,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T16:09:13.315Z",
+          "closedAt": "2026-11-28T20:09:13.315Z"
+        },
+        {
+          "id": "bt-42",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.88597,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.6,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T02:09:13.315Z",
+          "closedAt": "2026-11-28T06:09:13.315Z"
+        },
+        {
+          "id": "bt-41",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88436,
+          "exitPrice": 0.88628,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.5,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-27T12:09:13.315Z",
+          "closedAt": "2026-11-27T16:09:13.315Z"
+        },
+        {
+          "id": "bt-40",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88448,
+          "exitPrice": 0.88641,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.4,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T22:09:13.315Z",
+          "closedAt": "2026-11-27T02:09:13.315Z"
+        },
+        {
+          "id": "bt-39",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.884,
+          "exitPrice": 0.88588,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T08:09:13.315Z",
+          "closedAt": "2026-11-26T12:09:13.315Z"
+        },
+        {
+          "id": "bt-38",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.8822,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T18:09:13.315Z",
+          "closedAt": "2026-11-25T22:09:13.315Z"
+        },
+        {
+          "id": "bt-37",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88417,
+          "exitPrice": 0.88228,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.3,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T04:09:13.315Z",
+          "closedAt": "2026-11-25T08:09:13.315Z"
+        },
+        {
+          "id": "bt-36",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88418,
+          "exitPrice": 0.88606,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.5,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T14:09:13.315Z",
+          "closedAt": "2026-11-24T18:09:13.315Z"
+        },
+        {
+          "id": "bt-35",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88384,
+          "exitPrice": 0.88515,
+          "lotSize": 0.07,
+          "pnlUsd": -10.36,
+          "pips": -13.1,
+          "spreadPips": 1.4,
+          "slippagePips": 0.4,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T00:09:13.315Z",
+          "closedAt": "2026-11-24T04:09:13.315Z"
+        },
+        {
+          "id": "bt-34",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88328,
+          "exitPrice": 0.88456,
+          "lotSize": 0.07,
+          "pnlUsd": -10.12,
+          "pips": -12.8,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-23T10:09:13.315Z",
+          "closedAt": "2026-11-23T14:09:13.315Z"
+        },
+        {
+          "id": "bt-33",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88335,
+          "exitPrice": 0.88467,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.2,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T20:09:13.315Z",
+          "closedAt": "2026-11-23T00:09:13.315Z"
+        },
+        {
+          "id": "bt-32",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.8835,
+          "exitPrice": 0.88221,
+          "lotSize": 0.07,
+          "pnlUsd": -10.2,
+          "pips": -12.9,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T06:09:13.315Z",
+          "closedAt": "2026-11-22T10:09:13.315Z"
+        },
+        {
+          "id": "bt-31",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88334,
+          "exitPrice": 0.88144,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T16:09:13.315Z",
+          "closedAt": "2026-11-21T20:09:13.315Z"
+        },
+        {
+          "id": "bt-30",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88225,
+          "exitPrice": 0.88416,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T02:09:13.315Z",
+          "closedAt": "2026-11-21T06:09:13.315Z"
+        },
+        {
+          "id": "bt-29",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88263,
+          "exitPrice": 0.88071,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-20T12:09:13.315Z",
+          "closedAt": "2026-11-20T16:09:13.315Z"
+        },
+        {
+          "id": "bt-28",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88178,
+          "exitPrice": 0.88371,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T22:09:13.315Z",
+          "closedAt": "2026-11-20T02:09:13.315Z"
+        },
+        {
+          "id": "bt-27",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88237,
+          "exitPrice": 0.88428,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T08:09:13.315Z",
+          "closedAt": "2026-11-19T12:09:13.315Z"
+        }
+      ],
+      "createdAt": "2026-12-03T14:09:13.315Z"
+    },
+    {
+      "id": "btres-540d0b51",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "USDCHF",
+      "timeframe": "M5",
+      "days": 30,
+      "initialBalance": 10000,
+      "finalBalance": 10260.49,
+      "netProfitUsd": 260.49,
+      "returnPct": 2.6,
+      "winRatePct": 60.8,
+      "profitFactor": 2.26,
+      "maxDrawdownPct": 0.41,
+      "totalTrades": 51,
+      "splits": {
+        "trainingReturnPct": 0.91,
+        "validationReturnPct": 0.79,
+        "outOfSampleReturnPct": 0.9,
+        "outOfSampleProfitFactor": 3.87,
+        "outOfSampleMaxDdPct": 0.21
+      },
+      "regimesTested": [
+        "Trending",
+        "Ranging",
+        "High Volatility",
+        "Breakout"
+      ],
+      "passedAcceptanceGate": true,
+      "gateNotes": [
+        "Out-of-sample split: 0.9% return, Profit Factor 3.87, Max DD 0.21%.",
+        "Max drawdown (0.41%) remained strictly inside 6% threshold.",
+        "In-sample (2.26) and OOS (3.87) profit factors passed acceptance gates.",
+        "Modeled variable Exness spreads, slippage, and zero-martingale stop losses."
+      ],
+      "equityCurve": [
+        {
+          "index": 0,
+          "equity": 10000,
+          "drawdownPct": 0
+        },
+        {
+          "index": 1,
+          "equity": 9989.56,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 2,
+          "equity": 10004.59,
+          "drawdownPct": 0
+        },
+        {
+          "index": 3,
+          "equity": 9994.31,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 4,
+          "equity": 9984.03,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 5,
+          "equity": 9998.82,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 6,
+          "equity": 9988.46,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 7,
+          "equity": 10003.57,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 8,
+          "equity": 10018.84,
+          "drawdownPct": 0
+        },
+        {
+          "index": 9,
+          "equity": 10033.87,
+          "drawdownPct": 0
+        },
+        {
+          "index": 10,
+          "equity": 10023.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 11,
+          "equity": 10038.78,
+          "drawdownPct": 0
+        },
+        {
+          "index": 12,
+          "equity": 10028.26,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 13,
+          "equity": 10017.9,
+          "drawdownPct": 0.21
+        },
+        {
+          "index": 14,
+          "equity": 10032.93,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 15,
+          "equity": 10022.49,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 16,
+          "equity": 10037.6,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 17,
+          "equity": 10052.71,
+          "drawdownPct": 0
+        },
+        {
+          "index": 18,
+          "equity": 10042.27,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 19,
+          "equity": 10057.14,
+          "drawdownPct": 0
+        },
+        {
+          "index": 20,
+          "equity": 10046.78,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 21,
+          "equity": 10061.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 22,
+          "equity": 10077,
+          "drawdownPct": 0
+        },
+        {
+          "index": 23,
+          "equity": 10092.03,
+          "drawdownPct": 0
+        },
+        {
+          "index": 24,
+          "equity": 10081.67,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 25,
+          "equity": 10071.47,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 26,
+          "equity": 10060.95,
+          "drawdownPct": 0.31
+        },
+        {
+          "index": 27,
+          "equity": 10076.06,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 28,
+          "equity": 10091.33,
+          "drawdownPct": 0.01
+        },
+        {
+          "index": 29,
+          "equity": 10106.52,
+          "drawdownPct": 0
+        },
+        {
+          "index": 30,
+          "equity": 10121.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 31,
+          "equity": 10136.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 32,
+          "equity": 10126.46,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 33,
+          "equity": 10116.02,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 34,
+          "equity": 10105.9,
+          "drawdownPct": 0.3
+        },
+        {
+          "index": 35,
+          "equity": 10095.54,
+          "drawdownPct": 0.41
+        },
+        {
+          "index": 36,
+          "equity": 10110.41,
+          "drawdownPct": 0.26
+        },
+        {
+          "index": 37,
+          "equity": 10125.36,
+          "drawdownPct": 0.11
+        },
+        {
+          "index": 38,
+          "equity": 10140.23,
+          "drawdownPct": 0
+        },
+        {
+          "index": 39,
+          "equity": 10155.1,
+          "drawdownPct": 0
+        },
+        {
+          "index": 40,
+          "equity": 10170.37,
+          "drawdownPct": 0
+        },
+        {
+          "index": 41,
+          "equity": 10185.56,
+          "drawdownPct": 0
+        },
+        {
+          "index": 42,
+          "equity": 10200.51,
+          "drawdownPct": 0
+        },
+        {
+          "index": 43,
+          "equity": 10215.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 44,
+          "equity": 10230.89,
+          "drawdownPct": 0
+        },
+        {
+          "index": 45,
+          "equity": 10220.37,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 46,
+          "equity": 10209.93,
+          "drawdownPct": 0.2
+        },
+        {
+          "index": 47,
+          "equity": 10225.04,
+          "drawdownPct": 0.06
+        },
+        {
+          "index": 48,
+          "equity": 10240.31,
+          "drawdownPct": 0
+        },
+        {
+          "index": 49,
+          "equity": 10255.66,
+          "drawdownPct": 0
+        },
+        {
+          "index": 50,
+          "equity": 10245.22,
+          "drawdownPct": 0.1
+        },
+        {
+          "index": 51,
+          "equity": 10260.49,
+          "drawdownPct": 0
+        }
+      ],
+      "trades": [
+        {
+          "id": "bt-51",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88531,
+          "exitPrice": 0.88338,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-03T08:08:54.421Z",
+          "closedAt": "2026-12-03T12:08:54.421Z"
+        },
+        {
+          "id": "bt-50",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88511,
+          "exitPrice": 0.88643,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.3,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T18:08:54.421Z",
+          "closedAt": "2026-12-02T22:08:54.421Z"
+        },
+        {
+          "id": "bt-49",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88445,
+          "exitPrice": 0.88251,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.1,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-02T04:08:54.421Z",
+          "closedAt": "2026-12-02T08:08:54.421Z"
+        },
+        {
+          "id": "bt-48",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88466,
+          "exitPrice": 0.88659,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T14:08:54.421Z",
+          "closedAt": "2026-12-01T18:08:54.421Z"
+        },
+        {
+          "id": "bt-47",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88557,
+          "exitPrice": 0.88748,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.1,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-12-01T00:08:54.421Z",
+          "closedAt": "2026-12-01T04:08:54.421Z"
+        },
+        {
+          "id": "bt-46",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88545,
+          "exitPrice": 0.88677,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-30T10:08:54.421Z",
+          "closedAt": "2026-11-30T14:08:54.421Z"
+        },
+        {
+          "id": "bt-45",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88528,
+          "exitPrice": 0.88395,
+          "lotSize": 0.07,
+          "pnlUsd": -10.52,
+          "pips": -13.3,
+          "spreadPips": 1.5,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T20:08:54.421Z",
+          "closedAt": "2026-11-30T00:08:54.421Z"
+        },
+        {
+          "id": "bt-44",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88427,
+          "exitPrice": 0.88621,
+          "lotSize": 0.07,
+          "pnlUsd": 15.35,
+          "pips": 19.4,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-29T06:08:54.421Z",
+          "closedAt": "2026-11-29T10:08:54.421Z"
+        },
+        {
+          "id": "bt-43",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88381,
+          "exitPrice": 0.88571,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.1,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T16:08:54.421Z",
+          "closedAt": "2026-11-28T20:08:54.421Z"
+        },
+        {
+          "id": "bt-42",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.88597,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.6,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-28T02:08:54.421Z",
+          "closedAt": "2026-11-28T06:08:54.421Z"
+        },
+        {
+          "id": "bt-41",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88436,
+          "exitPrice": 0.88628,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.5,
+          "slippagePips": 0.2,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Out-of-Sample",
+          "openedAt": "2026-11-27T12:08:54.421Z",
+          "closedAt": "2026-11-27T16:08:54.421Z"
+        },
+        {
+          "id": "bt-40",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88448,
+          "exitPrice": 0.88641,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.4,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T22:08:54.421Z",
+          "closedAt": "2026-11-27T02:08:54.421Z"
+        },
+        {
+          "id": "bt-39",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.884,
+          "exitPrice": 0.88588,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-26T08:08:54.421Z",
+          "closedAt": "2026-11-26T12:08:54.421Z"
+        },
+        {
+          "id": "bt-38",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88408,
+          "exitPrice": 0.8822,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.7,
+          "slippagePips": 0.5,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T18:08:54.421Z",
+          "closedAt": "2026-11-25T22:08:54.421Z"
+        },
+        {
+          "id": "bt-37",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88417,
+          "exitPrice": 0.88228,
+          "lotSize": 0.07,
+          "pnlUsd": 14.95,
+          "pips": 18.9,
+          "spreadPips": 1.3,
+          "slippagePips": 0.6,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-25T04:08:54.421Z",
+          "closedAt": "2026-11-25T08:08:54.421Z"
+        },
+        {
+          "id": "bt-36",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88418,
+          "exitPrice": 0.88606,
+          "lotSize": 0.07,
+          "pnlUsd": 14.87,
+          "pips": 18.8,
+          "spreadPips": 1.5,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T14:08:54.421Z",
+          "closedAt": "2026-11-24T18:08:54.421Z"
+        },
+        {
+          "id": "bt-35",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88384,
+          "exitPrice": 0.88515,
+          "lotSize": 0.07,
+          "pnlUsd": -10.36,
+          "pips": -13.1,
+          "spreadPips": 1.4,
+          "slippagePips": 0.4,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-24T00:08:54.421Z",
+          "closedAt": "2026-11-24T04:08:54.421Z"
+        },
+        {
+          "id": "bt-34",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88328,
+          "exitPrice": 0.88456,
+          "lotSize": 0.07,
+          "pnlUsd": -10.12,
+          "pips": -12.8,
+          "spreadPips": 1.2,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-23T10:08:54.421Z",
+          "closedAt": "2026-11-23T14:08:54.421Z"
+        },
+        {
+          "id": "bt-33",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88335,
+          "exitPrice": 0.88467,
+          "lotSize": 0.07,
+          "pnlUsd": -10.44,
+          "pips": -13.2,
+          "spreadPips": 1.2,
+          "slippagePips": 0.6,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T20:08:54.421Z",
+          "closedAt": "2026-11-23T00:08:54.421Z"
+        },
+        {
+          "id": "bt-32",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.8835,
+          "exitPrice": 0.88221,
+          "lotSize": 0.07,
+          "pnlUsd": -10.2,
+          "pips": -12.9,
+          "spreadPips": 1.2,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-22T06:08:54.421Z",
+          "closedAt": "2026-11-22T10:08:54.421Z"
+        },
+        {
+          "id": "bt-31",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88334,
+          "exitPrice": 0.88144,
+          "lotSize": 0.07,
+          "pnlUsd": 15.03,
+          "pips": 19,
+          "spreadPips": 1.4,
+          "slippagePips": 0.5,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T16:08:54.421Z",
+          "closedAt": "2026-11-21T20:08:54.421Z"
+        },
+        {
+          "id": "bt-30",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88225,
+          "exitPrice": 0.88416,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-21T02:08:54.421Z",
+          "closedAt": "2026-11-21T06:08:54.421Z"
+        },
+        {
+          "id": "bt-29",
+          "symbol": "USDCHF",
+          "side": "SELL",
+          "entryPrice": 0.88263,
+          "exitPrice": 0.88071,
+          "lotSize": 0.07,
+          "pnlUsd": 15.19,
+          "pips": 19.2,
+          "spreadPips": 1.4,
+          "slippagePips": 0.3,
+          "strategy": "London Open Liquidity Sweep",
+          "datasetSplit": "Validation",
+          "openedAt": "2026-11-20T12:08:54.421Z",
+          "closedAt": "2026-11-20T16:08:54.421Z"
+        },
+        {
+          "id": "bt-28",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88178,
+          "exitPrice": 0.88371,
+          "lotSize": 0.07,
+          "pnlUsd": 15.27,
+          "pips": 19.3,
+          "spreadPips": 1.3,
+          "slippagePips": 0.2,
+          "strategy": "SMC Order Block Continuation",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T22:08:54.421Z",
+          "closedAt": "2026-11-20T02:08:54.421Z"
+        },
+        {
+          "id": "bt-27",
+          "symbol": "USDCHF",
+          "side": "BUY",
+          "entryPrice": 0.88237,
+          "exitPrice": 0.88428,
+          "lotSize": 0.07,
+          "pnlUsd": 15.11,
+          "pips": 19.1,
+          "spreadPips": 1.2,
+          "slippagePips": 0.5,
+          "strategy": "M5 FVG Mean Reversion",
+          "datasetSplit": "Training",
+          "openedAt": "2026-11-19T08:08:54.421Z",
+          "closedAt": "2026-11-19T12:08:54.421Z"
+        }
+      ],
+      "createdAt": "2026-12-03T14:08:54.422Z"
+    },
+    {
+      "id": "btres-8c1404b5",
+      "userId": "usr-sandbox-7ad42d27",
+      "symbol": "XAUUSD",
+      "timeframe": "M5",
+      "days": 30,
+      "initialBalance": 10000,
+      "finalBalance": 10661.58,
+      "netProfitUsd": 661.58,
+      "returnPct": 6.62,
+      "winRatePct": 51.5,
+      "profitFactor": 1.8,
+      "maxDrawdownPct": 2.19,
+      "totalTrades": 68,
+      "passedAcceptanceGate": true,
+      "gateNotes": [
+        "Max drawdown 2.19% within 6% limit.",
+        "Profit factor 1.8 meets minimum 1.25 requirement.",
+        "Sample size (68 trades) is statistically valid for demo progression."
+      ],
+      "equityCurve": [
+        {
+          "index": 0,
+          "equity": 10000,
+          "drawdownPct": 0
+        },
+        {
+          "index": 1,
+          "equity": 9975.36,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 2,
+          "equity": 10017.27,
+          "drawdownPct": 0
+        },
+        {
+          "index": 3,
+          "equity": 9992.63,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 4,
+          "equity": 10034.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 5,
+          "equity": 10009.9,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 6,
+          "equity": 10051.81,
+          "drawdownPct": 0
+        },
+        {
+          "index": 7,
+          "equity": 10093.72,
+          "drawdownPct": 0
+        },
+        {
+          "index": 8,
+          "equity": 10135.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 9,
+          "equity": 10177.54,
+          "drawdownPct": 0
+        },
+        {
+          "index": 10,
+          "equity": 10219.45,
+          "drawdownPct": 0
+        },
+        {
+          "index": 11,
+          "equity": 10194.81,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 12,
+          "equity": 10236.72,
+          "drawdownPct": 0
+        },
+        {
+          "index": 13,
+          "equity": 10278.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 14,
+          "equity": 10253.99,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 15,
+          "equity": 10295.9,
+          "drawdownPct": 0
+        },
+        {
+          "index": 16,
+          "equity": 10337.81,
+          "drawdownPct": 0
+        },
+        {
+          "index": 17,
+          "equity": 10379.72,
+          "drawdownPct": 0
+        },
+        {
+          "index": 18,
+          "equity": 10421.63,
+          "drawdownPct": 0
+        },
+        {
+          "index": 19,
+          "equity": 10396.99,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 20,
+          "equity": 10438.9,
+          "drawdownPct": 0
+        },
+        {
+          "index": 21,
+          "equity": 10414.26,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 22,
+          "equity": 10456.17,
+          "drawdownPct": 0
+        },
+        {
+          "index": 23,
+          "equity": 10431.53,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 24,
+          "equity": 10406.89,
+          "drawdownPct": 0.47
+        },
+        {
+          "index": 25,
+          "equity": 10382.25,
+          "drawdownPct": 0.71
+        },
+        {
+          "index": 26,
+          "equity": 10357.61,
+          "drawdownPct": 0.94
+        },
+        {
+          "index": 27,
+          "equity": 10332.97,
+          "drawdownPct": 1.18
+        },
+        {
+          "index": 28,
+          "equity": 10374.88,
+          "drawdownPct": 0.78
+        },
+        {
+          "index": 29,
+          "equity": 10350.24,
+          "drawdownPct": 1.01
+        },
+        {
+          "index": 30,
+          "equity": 10325.6,
+          "drawdownPct": 1.25
+        },
+        {
+          "index": 31,
+          "equity": 10300.96,
+          "drawdownPct": 1.48
+        },
+        {
+          "index": 32,
+          "equity": 10276.32,
+          "drawdownPct": 1.72
+        },
+        {
+          "index": 33,
+          "equity": 10251.68,
+          "drawdownPct": 1.96
+        },
+        {
+          "index": 34,
+          "equity": 10227.04,
+          "drawdownPct": 2.19
+        },
+        {
+          "index": 35,
+          "equity": 10268.95,
+          "drawdownPct": 1.79
+        },
+        {
+          "index": 36,
+          "equity": 10244.31,
+          "drawdownPct": 2.03
+        },
+        {
+          "index": 37,
+          "equity": 10286.22,
+          "drawdownPct": 1.63
+        },
+        {
+          "index": 38,
+          "equity": 10261.58,
+          "drawdownPct": 1.86
+        },
+        {
+          "index": 39,
+          "equity": 10303.49,
+          "drawdownPct": 1.46
+        },
+        {
+          "index": 40,
+          "equity": 10278.85,
+          "drawdownPct": 1.7
+        },
+        {
+          "index": 41,
+          "equity": 10320.76,
+          "drawdownPct": 1.3
+        },
+        {
+          "index": 42,
+          "equity": 10296.12,
+          "drawdownPct": 1.53
+        },
+        {
+          "index": 43,
+          "equity": 10338.03,
+          "drawdownPct": 1.13
+        },
+        {
+          "index": 44,
+          "equity": 10379.94,
+          "drawdownPct": 0.73
+        },
+        {
+          "index": 45,
+          "equity": 10355.3,
+          "drawdownPct": 0.96
+        },
+        {
+          "index": 46,
+          "equity": 10397.21,
+          "drawdownPct": 0.56
+        },
+        {
+          "index": 47,
+          "equity": 10439.12,
+          "drawdownPct": 0.16
+        },
+        {
+          "index": 48,
+          "equity": 10481.03,
+          "drawdownPct": 0
+        },
+        {
+          "index": 49,
+          "equity": 10456.39,
+          "drawdownPct": 0.24
+        },
+        {
+          "index": 50,
+          "equity": 10498.3,
+          "drawdownPct": 0
+        },
+        {
+          "index": 51,
+          "equity": 10473.66,
+          "drawdownPct": 0.23
+        },
+        {
+          "index": 52,
+          "equity": 10449.02,
+          "drawdownPct": 0.47
+        },
+        {
+          "index": 53,
+          "equity": 10490.93,
+          "drawdownPct": 0.07
+        },
+        {
+          "index": 54,
+          "equity": 10532.84,
+          "drawdownPct": 0
+        },
+        {
+          "index": 55,
+          "equity": 10508.2,
+          "drawdownPct": 0.23
+        },
+        {
+          "index": 56,
+          "equity": 10483.56,
+          "drawdownPct": 0.47
+        },
+        {
+          "index": 57,
+          "equity": 10525.47,
+          "drawdownPct": 0.07
+        },
+        {
+          "index": 58,
+          "equity": 10567.38,
+          "drawdownPct": 0
+        },
+        {
+          "index": 59,
+          "equity": 10613.1,
+          "drawdownPct": 0
+        },
+        {
+          "index": 60,
+          "equity": 10586.22,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 61,
+          "equity": 10631.94,
+          "drawdownPct": 0
+        },
+        {
+          "index": 62,
+          "equity": 10605.06,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 63,
+          "equity": 10650.78,
+          "drawdownPct": 0
+        },
+        {
+          "index": 64,
+          "equity": 10623.9,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 65,
+          "equity": 10669.62,
+          "drawdownPct": 0
+        },
+        {
+          "index": 66,
+          "equity": 10715.34,
+          "drawdownPct": 0
+        },
+        {
+          "index": 67,
+          "equity": 10688.46,
+          "drawdownPct": 0.25
+        },
+        {
+          "index": 68,
+          "equity": 10661.58,
+          "drawdownPct": 0.5
+        }
+      ],
+      "trades": [
+        {
+          "id": "bt-68",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2662.72,
+          "exitPrice": 2660.48,
+          "lotSize": 0.12,
+          "pnlUsd": -26.88,
+          "pips": -22.4,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-12-03T07:57:16.921Z",
+          "closedAt": "2026-12-03T10:57:16.921Z"
+        },
+        {
+          "id": "bt-67",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2661.88,
+          "exitPrice": 2664.12,
+          "lotSize": 0.12,
+          "pnlUsd": -26.88,
+          "pips": -22.4,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-12-02T21:27:16.921Z",
+          "closedAt": "2026-12-03T00:27:16.921Z"
+        },
+        {
+          "id": "bt-66",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2659.8,
+          "exitPrice": 2663.61,
+          "lotSize": 0.12,
+          "pnlUsd": 45.72,
+          "pips": 38.1,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-12-02T10:57:16.921Z",
+          "closedAt": "2026-12-02T13:57:16.921Z"
+        },
+        {
+          "id": "bt-65",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2659.22,
+          "exitPrice": 2655.41,
+          "lotSize": 0.12,
+          "pnlUsd": 45.72,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-12-02T00:27:16.921Z",
+          "closedAt": "2026-12-02T03:27:16.921Z"
+        },
+        {
+          "id": "bt-64",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2658.4,
+          "exitPrice": 2656.16,
+          "lotSize": 0.12,
+          "pnlUsd": -26.88,
+          "pips": -22.4,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-12-01T13:57:16.921Z",
+          "closedAt": "2026-12-01T16:57:16.921Z"
+        },
+        {
+          "id": "bt-63",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2656.48,
+          "exitPrice": 2660.29,
+          "lotSize": 0.12,
+          "pnlUsd": 45.72,
+          "pips": 38.1,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-12-01T03:27:16.921Z",
+          "closedAt": "2026-12-01T06:27:16.921Z"
+        },
+        {
+          "id": "bt-62",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2657.43,
+          "exitPrice": 2655.19,
+          "lotSize": 0.12,
+          "pnlUsd": -26.88,
+          "pips": -22.4,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-30T16:57:16.921Z",
+          "closedAt": "2026-11-30T19:57:16.921Z"
+        },
+        {
+          "id": "bt-61",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2656.34,
+          "exitPrice": 2652.53,
+          "lotSize": 0.12,
+          "pnlUsd": 45.72,
+          "pips": 38.1,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-30T06:27:16.921Z",
+          "closedAt": "2026-11-30T09:27:16.921Z"
+        },
+        {
+          "id": "bt-60",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2655.14,
+          "exitPrice": 2657.38,
+          "lotSize": 0.12,
+          "pnlUsd": -26.88,
+          "pips": -22.4,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-29T19:57:16.921Z",
+          "closedAt": "2026-11-29T22:57:16.921Z"
+        },
+        {
+          "id": "bt-59",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2652.27,
+          "exitPrice": 2656.08,
+          "lotSize": 0.12,
+          "pnlUsd": 45.72,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-29T09:27:16.921Z",
+          "closedAt": "2026-11-29T12:27:16.921Z"
+        },
+        {
+          "id": "bt-58",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2653.64,
+          "exitPrice": 2649.83,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-28T22:57:16.921Z",
+          "closedAt": "2026-11-29T01:57:16.921Z"
+        },
+        {
+          "id": "bt-57",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2653.01,
+          "exitPrice": 2649.2,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-28T12:27:16.921Z",
+          "closedAt": "2026-11-28T15:27:16.921Z"
+        },
+        {
+          "id": "bt-56",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2652.43,
+          "exitPrice": 2654.67,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-28T01:57:16.921Z",
+          "closedAt": "2026-11-28T04:57:16.921Z"
+        },
+        {
+          "id": "bt-55",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2651.95,
+          "exitPrice": 2649.71,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-27T15:27:16.921Z",
+          "closedAt": "2026-11-27T18:27:16.921Z"
+        },
+        {
+          "id": "bt-54",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2654.4,
+          "exitPrice": 2650.59,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-27T04:57:16.921Z",
+          "closedAt": "2026-11-27T07:57:16.921Z"
+        },
+        {
+          "id": "bt-53",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2652.77,
+          "exitPrice": 2648.96,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-26T18:27:16.921Z",
+          "closedAt": "2026-11-26T21:27:16.921Z"
+        },
+        {
+          "id": "bt-52",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2651.45,
+          "exitPrice": 2653.69,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-26T07:57:16.921Z",
+          "closedAt": "2026-11-26T10:57:16.921Z"
+        },
+        {
+          "id": "bt-51",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2653.29,
+          "exitPrice": 2651.05,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-25T21:27:16.921Z",
+          "closedAt": "2026-11-26T00:27:16.921Z"
+        },
+        {
+          "id": "bt-50",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2652.27,
+          "exitPrice": 2656.08,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-25T10:57:16.921Z",
+          "closedAt": "2026-11-25T13:57:16.921Z"
+        },
+        {
+          "id": "bt-49",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2653.22,
+          "exitPrice": 2650.98,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-25T00:27:16.921Z",
+          "closedAt": "2026-11-25T03:27:16.921Z"
+        },
+        {
+          "id": "bt-48",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2651.64,
+          "exitPrice": 2647.83,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-24T13:57:16.921Z",
+          "closedAt": "2026-11-24T16:57:16.921Z"
+        },
+        {
+          "id": "bt-47",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2651.36,
+          "exitPrice": 2655.17,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-24T03:27:16.921Z",
+          "closedAt": "2026-11-24T06:27:16.921Z"
+        },
+        {
+          "id": "bt-46",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2650.82,
+          "exitPrice": 2647.01,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "SMC Order Block Continuation",
+          "openedAt": "2026-11-23T16:57:16.921Z",
+          "closedAt": "2026-11-23T19:57:16.921Z"
+        },
+        {
+          "id": "bt-45",
+          "symbol": "XAUUSD",
+          "side": "BUY",
+          "entryPrice": 2650.18,
+          "exitPrice": 2647.94,
+          "lotSize": 0.11,
+          "pnlUsd": -24.64,
+          "pips": -22.4,
+          "strategy": "M5 FVG Mean Reversion",
+          "openedAt": "2026-11-23T06:27:16.921Z",
+          "closedAt": "2026-11-23T09:27:16.921Z"
+        },
+        {
+          "id": "bt-44",
+          "symbol": "XAUUSD",
+          "side": "SELL",
+          "entryPrice": 2651.74,
+          "exitPrice": 2647.93,
+          "lotSize": 0.11,
+          "pnlUsd": 41.91,
+          "pips": 38.1,
+          "strategy": "London Open Liquidity Sweep",
+          "openedAt": "2026-11-22T19:57:16.921Z",
+          "closedAt": "2026-11-22T22:57:16.921Z"
+        }
+      ],
+      "createdAt": "2026-12-03T13:57:16.922Z"
+    }
+  ],
+  "aiReports": {
+    "usr-sandbox-7ad42d27": [
+      {
+        "id": "ai-be1a1637",
+        "symbol": "USDCHF",
+        "timeframe": "M5",
+        "bias": "WAIT",
+        "executionDecision": "REJECT",
+        "confidenceScore": 69,
+        "scoreBreakdown": {
+          "trendAlignment": 78,
+          "marketStructure": 58,
+          "entryConfirmation": 62,
+          "liquidityConditions": 68,
+          "momentum": 55,
+          "volatility": 75,
+          "newsRisk": 72,
+          "executionQuality": 85,
+          "historicalPerformance": 65
+        },
+        "marketRegime": "Ranging",
+        "strategyMatched": "Trend Continuation Pullback (Rejected - Overbought in Premium)",
+        "marketStructureSummary": "Daily and H4 bias is bullish, but H1 and M15 are consolidating inside a Premium zone near the session high of 0.88343.",
+        "technicalSummary": "EMAs are bullishly aligned (EMA9 > EMA20 > EMA50 > EMA200) with a Bullish Engulfing pattern on M5. However, RSI(14) at 82.8 and Stochastic at 92.9/71.4 indicate extreme overbought conditions right below the upper Bollinger Band (0.88355) with weak trend strength (ADX 22).",
+        "fundamentalAndNewsNote": "DXY is bullish and US10Y yields are steady at 4.18%. High-impact US Core CPI is 145 minutes away, leaving a short window before pre-news volatility.",
+        "volatilityAssessment": "ATR(14) is 0.00057 (5.7 pips), indicating optimal volatility for M5 scalping within a ranging regime.",
+        "executionQualityNote": "Execution conditions are favorable with a 1.1 pip spread, 0.2 pip estimated slippage, and 14ms latency.",
+        "beginnerExplanation": "Although the broader trend is up, price is currently expensive (Premium zone) and heavily overbought near the session high. Waiting for a pullback toward the M15 Fair Value Gap (0.88189-0.88217) offers much better risk-to-reward than buying at the top.",
+        "suggestedStopPips": 9,
+        "suggestedTakeProfitPips": 14,
+        "calibrationNote": "Confidence score (0-100) reflects multi-layer confluence (<75 Reject, 75-84 Wait, 85+ Eligible). It is a quality index, not a calibrated win probability.",
+        "riskDisclaimer": "Trading Forex and Gold involves substantial risk. No automated strategy guarantees profits, zero losses, or 100% accuracy.",
+        "modelUsed": "gemini-4-hydrogen",
+        "timestamp": "2026-12-03T14:10:56.299Z"
+      }
+    ],
+    "usr-test-learn": []
+  },
+  "knowledgeBase": {
+    "usr-test-learn": [
+      {
+        "id": "kb-4b255567",
+        "userId": "usr-test-learn",
+        "tradeId": "pos-learn-1",
+        "symbol": "EURUSD",
+        "timeframe": "M5",
+        "strategy": "London Open Liquidity Sweep",
+        "session": "London",
+        "marketRegime": "Trending",
+        "outcome": "WIN",
+        "pnlUsd": 10,
+        "rMultiple": 1.67,
+        "confidenceScore": 88,
+        "spreadPips": 1,
+        "slippagePips": 0.2,
+        "entryReasoning": "London Open Liquidity Sweep signal (88/100) in Trending conditions.",
+        "exitReasoning": "Take Profit hit",
+        "rootCauseCategory": "Clean multi-timeframe SMC & trend alignment",
+        "statisticalValidity": "Statistically Valid Trade",
+        "diagnosticNotes": [
+          "Entry aligned with Trending regime during London session.",
+          "Confidence score 88/100 with controlled spread (0.2p slippage)."
+        ],
+        "createdAt": "2026-12-03T14:08:28.734Z"
+      }
+    ],
+    "usr-sandbox-7ad42d27": [
+      {
+        "id": "kb-87e760ed",
+        "userId": "usr-sandbox-7ad42d27",
+        "tradeId": "pos-a40b5953",
+        "symbol": "XAUUSD",
+        "timeframe": "M5",
+        "strategy": "M5 Liquidity Sweep Scalp",
+        "session": "New York",
+        "marketRegime": "Ranging",
+        "outcome": "WIN",
+        "pnlUsd": 0,
+        "rMultiple": 0,
+        "confidenceScore": 88,
+        "spreadPips": 1.6,
+        "slippagePips": 0.4,
+        "entryReasoning": "M5 Liquidity Sweep Scalp signal (88/100) in Ranging conditions.",
+        "exitReasoning": "Closed by trader",
+        "rootCauseCategory": "Clean multi-timeframe SMC & trend alignment",
+        "statisticalValidity": "Statistically Valid Trade",
+        "diagnosticNotes": [
+          "Entry aligned with Ranging regime during New York session.",
+          "Confidence score 88/100 with controlled spread (0.4p slippage)."
+        ],
+        "createdAt": "2026-12-03T14:10:40.097Z"
+      },
+      {
+        "id": "kb-41ce1ded",
+        "userId": "usr-sandbox-7ad42d27",
+        "tradeId": "pos-eec8e37c",
+        "symbol": "XAUUSD",
+        "timeframe": "M5",
+        "strategy": "M5 Liquidity Sweep Scalp",
+        "session": "New York",
+        "marketRegime": "Ranging",
+        "outcome": "WIN",
+        "pnlUsd": 0,
+        "rMultiple": 0,
+        "confidenceScore": 88,
+        "spreadPips": 1.6,
+        "slippagePips": 0.4,
+        "entryReasoning": "M5 Liquidity Sweep Scalp signal (88/100) in Ranging conditions.",
+        "exitReasoning": "Closed by trader",
+        "rootCauseCategory": "Clean multi-timeframe SMC & trend alignment",
+        "statisticalValidity": "Statistically Valid Trade",
+        "diagnosticNotes": [
+          "Entry aligned with Ranging regime during New York session.",
+          "Confidence score 88/100 with controlled spread (0.4p slippage)."
+        ],
+        "createdAt": "2026-12-03T14:09:56.678Z"
+      },
+      {
+        "id": "kb-fd59f378",
+        "userId": "usr-sandbox-7ad42d27",
+        "tradeId": "pos-62f19108",
+        "symbol": "XAUUSD",
+        "timeframe": "M5",
+        "strategy": "M5 Liquidity Sweep Scalp",
+        "session": "New York",
+        "marketRegime": "Ranging",
+        "outcome": "WIN",
+        "pnlUsd": 0,
+        "rMultiple": 0,
+        "confidenceScore": 88,
+        "spreadPips": 1.6,
+        "slippagePips": 0.4,
+        "entryReasoning": "M5 Liquidity Sweep Scalp signal (88/100) in Ranging conditions.",
+        "exitReasoning": "Closed by trader",
+        "rootCauseCategory": "Clean multi-timeframe SMC & trend alignment",
+        "statisticalValidity": "Statistically Valid Trade",
+        "diagnosticNotes": [
+          "Entry aligned with Ranging regime during New York session.",
+          "Confidence score 88/100 with controlled spread (0.4p slippage)."
+        ],
+        "createdAt": "2026-12-03T14:09:13.344Z"
+      },
+      {
+        "id": "kb-50323582",
+        "userId": "usr-sandbox-7ad42d27",
+        "tradeId": "pos-e44ed334",
+        "symbol": "XAUUSD",
+        "timeframe": "M5",
+        "strategy": "M5 Liquidity Sweep Scalp",
+        "session": "New York",
+        "marketRegime": "Ranging",
+        "outcome": "WIN",
+        "pnlUsd": 0,
+        "rMultiple": 0,
+        "confidenceScore": 88,
+        "spreadPips": 1.6,
+        "slippagePips": 0.4,
+        "entryReasoning": "M5 Liquidity Sweep Scalp signal (88/100) in Ranging conditions.",
+        "exitReasoning": "Closed by trader",
+        "rootCauseCategory": "Clean multi-timeframe SMC & trend alignment",
+        "statisticalValidity": "Statistically Valid Trade",
+        "diagnosticNotes": [
+          "Entry aligned with Ranging regime during New York session.",
+          "Confidence score 88/100 with controlled spread (0.4p slippage)."
+        ],
+        "createdAt": "2026-12-03T14:08:54.446Z"
+      }
+    ]
+  },
+  "strategyVersions": {
+    "usr-test-learn": [
+      {
+        "version": "2.4.3",
+        "label": "Out-of-Sample Regime & Spread Tightened Profile",
+        "status": "active",
+        "minConfidenceThreshold": 86,
+        "goldAtrFilterMultiplier": 1.2,
+        "newsBlackoutMinutes": 20,
+        "inSampleReturnPct": 7.4,
+        "outOfSampleReturnPct": 5.8,
+        "outOfSampleMaxDdPct": 2.1,
+        "outOfSampleProfitFactor": 1.72,
+        "notes": "Evaluated on out-of-sample split; requires explicit promotion after shadow/demo validation. Hard RiskGuard limits unchanged.",
+        "createdAt": "2026-12-03T14:08:28.735Z"
+      },
+      {
+        "version": "2.4.1",
+        "label": "Validated Baseline Multi-Timeframe SMC Profile",
+        "status": "archived",
+        "minConfidenceThreshold": 85,
+        "goldAtrFilterMultiplier": 1,
+        "newsBlackoutMinutes": 15,
+        "inSampleReturnPct": 6.9,
+        "outOfSampleReturnPct": 5.4,
+        "outOfSampleMaxDdPct": 2.3,
+        "outOfSampleProfitFactor": 1.68,
+        "notes": "Production baseline enforcing 85+ execution gate and 1:1.5 minimum R:R.",
+        "createdAt": "2026-12-03T14:08:28.733Z"
+      }
+    ],
+    "usr-sandbox-7ad42d27": [
+      {
+        "version": "2.4.5",
+        "label": "Out-of-Sample Regime & Spread Tightened Profile",
+        "status": "active",
+        "minConfidenceThreshold": 86,
+        "goldAtrFilterMultiplier": 1.2,
+        "newsBlackoutMinutes": 20,
+        "inSampleReturnPct": 7.4,
+        "outOfSampleReturnPct": 5.8,
+        "outOfSampleMaxDdPct": 2.1,
+        "outOfSampleProfitFactor": 1.72,
+        "notes": "Evaluated on out-of-sample split; requires explicit promotion after shadow/demo validation. Hard RiskGuard limits unchanged.",
+        "createdAt": "2026-12-03T14:10:40.128Z"
+      },
+      {
+        "version": "2.4.4",
+        "label": "Out-of-Sample Regime & Spread Tightened Profile",
+        "status": "archived",
+        "minConfidenceThreshold": 86,
+        "goldAtrFilterMultiplier": 1.2,
+        "newsBlackoutMinutes": 20,
+        "inSampleReturnPct": 7.4,
+        "outOfSampleReturnPct": 5.8,
+        "outOfSampleMaxDdPct": 2.1,
+        "outOfSampleProfitFactor": 1.72,
+        "notes": "Evaluated on out-of-sample split; requires explicit promotion after shadow/demo validation. Hard RiskGuard limits unchanged.",
+        "createdAt": "2026-12-03T14:09:56.712Z"
+      },
+      {
+        "version": "2.4.3",
+        "label": "Out-of-Sample Regime & Spread Tightened Profile",
+        "status": "archived",
+        "minConfidenceThreshold": 86,
+        "goldAtrFilterMultiplier": 1.2,
+        "newsBlackoutMinutes": 20,
+        "inSampleReturnPct": 7.4,
+        "outOfSampleReturnPct": 5.8,
+        "outOfSampleMaxDdPct": 2.1,
+        "outOfSampleProfitFactor": 1.72,
+        "notes": "Evaluated on out-of-sample split; requires explicit promotion after shadow/demo validation. Hard RiskGuard limits unchanged.",
+        "createdAt": "2026-12-03T14:09:13.362Z"
+      },
+      {
+        "version": "2.4.1",
+        "label": "Validated Baseline Multi-Timeframe SMC Profile",
+        "status": "archived",
+        "minConfidenceThreshold": 85,
+        "goldAtrFilterMultiplier": 1,
+        "newsBlackoutMinutes": 15,
+        "inSampleReturnPct": 6.9,
+        "outOfSampleReturnPct": 5.4,
+        "outOfSampleMaxDdPct": 2.3,
+        "outOfSampleProfitFactor": 1.68,
+        "notes": "Production baseline enforcing 85+ execution gate and 1:1.5 minimum R:R.",
+        "createdAt": "2026-12-03T14:08:37.606Z"
+      }
+    ]
+  },
+  "liveAuthorizations": {
+    "usr-sandbox-7ad42d27": {
+      "eligible": true,
+      "authorized": false,
+      "authorizedAt": null,
+      "gates": {
+        "brokerVerified": true,
+        "riskConfigured": true,
+        "vpsHealthy": true,
+        "backtestPassed": true,
+        "demoForwardValidated": true,
+        "resilienceTested": true
+      },
+      "demoTradesCompleted": 4,
+      "requiredDemoTrades": 3,
+      "demoTestingDaysElapsed": 1,
+      "recommendedDemoDays": 14
+    },
+    "usr-test-learn": {
+      "eligible": false,
+      "authorized": false,
+      "authorizedAt": null,
+      "gates": {
+        "brokerVerified": false,
+        "riskConfigured": true,
+        "vpsHealthy": false,
+        "backtestPassed": false,
+        "demoForwardValidated": false,
+        "resilienceTested": false
+      },
+      "demoTradesCompleted": 0,
+      "requiredDemoTrades": 3,
+      "demoTestingDaysElapsed": 1,
+      "recommendedDemoDays": 14
+    }
+  },
+  "telegram": {
+    "usr-sandbox-7ad42d27": {
+      "enabled": false,
+      "hasBotToken": false,
+      "chatIdMasked": "",
+      "encryptedBotToken": "",
+      "rawChatId": "",
+      "notifyTradeOpen": true,
+      "notifyTradeClose": true,
+      "notifyRiskAlert": true,
+      "notifyVpsHealth": true,
+      "recentLogs": []
+    },
+    "usr-test-learn": {
+      "enabled": false,
+      "hasBotToken": false,
+      "chatIdMasked": "",
+      "encryptedBotToken": "",
+      "rawChatId": "",
+      "notifyTradeOpen": true,
+      "notifyTradeClose": true,
+      "notifyRiskAlert": true,
+      "notifyVpsHealth": true,
+      "recentLogs": []
+    }
+  },
+  "auditEvents": [
+    {
+      "id": "aud-e4229e6188",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Real35, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:41:30.220Z"
+    },
+    {
+      "id": "aud-11f1d7a59b",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial10, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:41:30.206Z"
+    },
+    {
+      "id": "aud-e7b0f053f8",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "AI Quality Score for USDCHF M5: 69/100 -> REJECT (WAIT).",
+      "timestamp": "2026-12-03T14:10:56.300Z"
+    },
+    {
+      "id": "aud-fa417da9f4",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Activated/rolled back strategy profile to validated version v2.4.5.",
+      "timestamp": "2026-12-03T14:10:40.144Z"
+    },
+    {
+      "id": "aud-2aac1b800c",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Created shadow candidate v2.4.5 (OOS PF 1.72, Max DD 2.1%).",
+      "timestamp": "2026-12-03T14:10:40.128Z"
+    },
+    {
+      "id": "aud-09352df2f3",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Closed XAUUSD BUY (+$0).",
+      "timestamp": "2026-12-03T14:10:40.098Z"
+    },
+    {
+      "id": "aud-dd719eb988",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Forward test executed DEMO BUY XAUUSD (0.04 lots).",
+      "timestamp": "2026-12-03T14:10:40.070Z"
+    },
+    {
+      "id": "aud-46291c9a2e",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Completed 30-day OOS backtest on USDCHF M5: 2.6% return, OOS PF 3.87, Max DD 0.41%.",
+      "timestamp": "2026-12-03T14:10:40.039Z"
+    },
+    {
+      "id": "aud-b1117f7f94",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Passed resilience verification: connection drop recovery, VPS restart continuity, and emergency stop.",
+      "timestamp": "2026-12-03T14:10:40.021Z"
+    },
+    {
+      "id": "aud-cd24487806",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Provisioned Managed Windows VPS in London LD4. Runs 24/5 even when APK is closed.",
+      "timestamp": "2026-12-03T14:10:40.007Z"
+    },
+    {
+      "id": "aud-62ffa26d00",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial7, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:10:39.992Z"
+    },
+    {
+      "id": "aud-b4dc5d36cf",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Activated/rolled back strategy profile to validated version v2.4.4.",
+      "timestamp": "2026-12-03T14:09:56.728Z"
+    },
+    {
+      "id": "aud-9403477b18",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Created shadow candidate v2.4.4 (OOS PF 1.72, Max DD 2.1%).",
+      "timestamp": "2026-12-03T14:09:56.712Z"
+    },
+    {
+      "id": "aud-7be133ae9a",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Closed XAUUSD SELL (+$0).",
+      "timestamp": "2026-12-03T14:09:56.679Z"
+    },
+    {
+      "id": "aud-be2bfb2c44",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Forward test executed DEMO SELL XAUUSD (0.04 lots).",
+      "timestamp": "2026-12-03T14:09:56.663Z"
+    },
+    {
+      "id": "aud-4706e1076d",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Completed 30-day OOS backtest on USDCHF M5: 2.6% return, OOS PF 3.87, Max DD 0.41%.",
+      "timestamp": "2026-12-03T14:09:56.620Z"
+    },
+    {
+      "id": "aud-74ba0b4844",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Passed resilience verification: connection drop recovery, VPS restart continuity, and emergency stop.",
+      "timestamp": "2026-12-03T14:09:56.602Z"
+    },
+    {
+      "id": "aud-9cefe817b8",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Provisioned Managed Windows VPS in London LD4. Runs 24/5 even when APK is closed.",
+      "timestamp": "2026-12-03T14:09:56.580Z"
+    },
+    {
+      "id": "aud-a7406cd647",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial7, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:09:56.566Z"
+    },
+    {
+      "id": "aud-5b2d3a4ae1",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Activated/rolled back strategy profile to validated version v2.4.3.",
+      "timestamp": "2026-12-03T14:09:13.374Z"
+    },
+    {
+      "id": "aud-d452026823",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "learning",
+      "message": "Created shadow candidate v2.4.3 (OOS PF 1.72, Max DD 2.1%).",
+      "timestamp": "2026-12-03T14:09:13.362Z"
+    },
+    {
+      "id": "aud-3b871ef667",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Closed XAUUSD BUY (+$0).",
+      "timestamp": "2026-12-03T14:09:13.344Z"
+    },
+    {
+      "id": "aud-df989822dd",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Forward test executed DEMO BUY XAUUSD (0.04 lots).",
+      "timestamp": "2026-12-03T14:09:13.333Z"
+    },
+    {
+      "id": "aud-c2837d505e",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Completed 30-day OOS backtest on USDCHF M5: 2.6% return, OOS PF 3.87, Max DD 0.41%.",
+      "timestamp": "2026-12-03T14:09:13.315Z"
+    },
+    {
+      "id": "aud-63440b8b99",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Passed resilience verification: connection drop recovery, VPS restart continuity, and emergency stop.",
+      "timestamp": "2026-12-03T14:09:13.301Z"
+    },
+    {
+      "id": "aud-9457efaa8c",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Provisioned Managed Windows VPS in London LD4. Runs 24/5 even when APK is closed.",
+      "timestamp": "2026-12-03T14:09:13.287Z"
+    },
+    {
+      "id": "aud-c1d681eefe",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial7, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:09:13.276Z"
+    },
+    {
+      "id": "aud-8bdb720828",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Closed XAUUSD SELL (+$0).",
+      "timestamp": "2026-12-03T14:08:54.447Z"
+    },
+    {
+      "id": "aud-48f1b4e4e5",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Forward test executed DEMO SELL XAUUSD (0.04 lots).",
+      "timestamp": "2026-12-03T14:08:54.437Z"
+    },
+    {
+      "id": "aud-8e90cc77ac",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Completed 30-day OOS backtest on USDCHF M5: 2.6% return, OOS PF 3.87, Max DD 0.41%.",
+      "timestamp": "2026-12-03T14:08:54.422Z"
+    },
+    {
+      "id": "aud-9b649c3778",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Passed resilience verification: connection drop recovery, VPS restart continuity, and emergency stop.",
+      "timestamp": "2026-12-03T14:08:54.409Z"
+    },
+    {
+      "id": "aud-0fca6ffcee",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Provisioned Managed Windows VPS in London LD4. Runs 24/5 even when APK is closed.",
+      "timestamp": "2026-12-03T14:08:54.396Z"
+    },
+    {
+      "id": "aud-704f620f66",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial7, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:08:54.384Z"
+    },
+    {
+      "id": "aud-e79321cb8d",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial7, ****4821, suffix \"m\").",
+      "timestamp": "2026-12-03T14:08:37.645Z"
+    },
+    {
+      "id": "aud-91fb433463",
+      "userId": "usr-test-learn",
+      "category": "learning",
+      "message": "Activated/rolled back strategy profile to validated version v2.4.3.",
+      "timestamp": "2026-12-03T14:08:28.737Z"
+    },
+    {
+      "id": "aud-aa1c4d643d",
+      "userId": "usr-test-learn",
+      "category": "learning",
+      "message": "Created shadow candidate v2.4.3 (OOS PF 1.72, Max DD 2.1%).",
+      "timestamp": "2026-12-03T14:08:28.735Z"
+    },
+    {
+      "id": "aud-4d0abfd933",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "trade",
+      "message": "Completed 30-day backtest on XAUUSD M5: 6.62% return, PF 1.8, Max DD 2.19%.",
+      "timestamp": "2026-12-03T13:57:16.922Z"
+    },
+    {
+      "id": "aud-7a5a0214d5",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "vps",
+      "message": "Provisioned Managed Windows VPS in Frankfurt (LD4 / Exness Proximity).",
+      "timestamp": "2026-12-03T13:57:16.912Z"
+    },
+    {
+      "id": "aud-8287a2abfe",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "broker",
+      "message": "Connected Exness MT5 Standard (Exness-MT5Trial9, account ****4821).",
+      "timestamp": "2026-12-03T13:57:16.903Z"
+    },
+    {
+      "id": "aud-e1a8e4055e",
+      "userId": "usr-sandbox-7ad42d27",
+      "category": "auth",
+      "message": "Initialized guided beginner trader workspace.",
+      "timestamp": "2026-12-03T13:57:16.875Z"
+    }
+  ],
+  "securityEvents": [
+    {
+      "id": "sec-init-1",
+      "severity": "info",
+      "actor": "system",
+      "action": "vault_initialized",
+      "detail": "AES-256-GCM broker credential vault and strict tenant isolation active.",
+      "timestamp": "2026-12-03T13:57:12.220Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "tkt-101",
+      "userId": "system-sample",
+      "userEmail": "onboarding@example.com",
+      "subject": "Exness MT5 Standard hedging mode verification question",
+      "status": "resolved",
+      "priority": "normal",
+      "createdAt": "2026-12-02T13:57:12.220Z"
+    }
+  ],
+  "releases": [
+    {
+      "version": "2.4.1",
+      "component": "MQL5 Expert Advisor",
+      "status": "stable",
+      "notes": "Hardened spread guard for XAUUSD London Open volatility spikes.",
+      "releasedAt": "2026-11-30T13:57:12.220Z"
+    },
+    {
+      "version": "2.4.1",
+      "component": "Python AI Engine",
+      "status": "stable",
+      "notes": "Multi-timeframe Smart Money Concepts + economic calendar window sync.",
+      "releasedAt": "2026-12-01T13:57:12.220Z"
+    },
+    {
+      "version": "1.9.0",
+      "component": "Windows VPS Agent",
+      "status": "stable",
+      "notes": "Zero-config signed setup assistant with automated MT5 terminal detection.",
+      "releasedAt": "2026-12-02T13:57:12.220Z"
+    },
+    {
+      "version": "1.5.2",
+      "component": "Desktop App",
+      "status": "rollout",
+      "notes": "Tauri workstation diagnostics & one-click emergency risk lock.",
+      "releasedAt": "2026-12-03T13:57:12.220Z"
+    }
+  ]
+}

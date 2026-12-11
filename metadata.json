@@ -1,0 +1,6 @@
+{
+  "name": "AI Forex Scalper",
+  "description": "Commercial automated Forex and Gold (XAUUSD) scalping platform for Exness MT5 Standard accounts, featuring guided beginner setup, multi-timeframe AI analysis, hard risk protection, managed & customer-owned Windows VPS deployment, and restricted administrative controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
